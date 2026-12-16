@@ -23,3 +23,7 @@ The CMake configuration requires ROOT. Consult the original analysis documentati
 ## 03 / Research context
 
 [Scientific portfolio and research profile](https://github.com/auroraleso)
+
+<div align="center">
+<img src="docs/meow-lab-notes.svg" width="100%" alt="Meow Carlo: Spectroscopy specialist. Every peak is suspicious until calibrated."/>
+</div>
